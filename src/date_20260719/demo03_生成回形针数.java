@@ -34,6 +34,9 @@ public class demo03_生成回形针数 {
                 num++;
                 matrix[i][j+1] = num;
                 j++;
+
+
+                //
             }
 
 
