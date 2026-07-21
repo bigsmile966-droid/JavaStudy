@@ -1,4 +1,4 @@
-package date_20260719;
+package date_20260719.回形针输出;
 
 /**
  * 类名：demo03_生成回形针数
